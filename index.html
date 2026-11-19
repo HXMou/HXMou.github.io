@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An analytics career portfolio connecting operational experience, business questions and evidence. Based in Cork, Ireland.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>Iris Mou | Portfolio</title>
+<meta property="og:site_name" content="Iris Mou | Portfolio">
+<meta property="og:title" content="Iris Mou | Portfolio">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23704ce0'/%3E%3Cpath d='M10 28V20M20 28V11M30 28V16' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=10">
+  <script src="app.js?v=9" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a href="#home" class="brand" aria-label="Iris Mou | Portfolio home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>Iris Mou |<br><strong>Portfolio</strong></span></a>
+  <nav aria-label="Main navigation"><a href="#work">Explore work <span>↗</span></a><a href="#about">About</a><a href="#toolkit">Toolkit</a></nav>
+
+</header>
+<main id="main">
+  <section class="hero page-width" id="home" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="status-dot"></span> IRIS MOU <span class="eyebrow-divider">/</span> CORK, IRELAND</p>
+      <h1 id="hero-title">Making sense<br>of <em>complexity.</em></h1>
+      <p class="hero-description">I bring an operations background and a computer science foundation to the questions behind the numbers.</p>
+      <p class="hero-sub">Exploring opportunities in data, business and operational analysis.</p>
+      <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="text-link" href="#about">A little about me <span aria-hidden="true">→</span></a></div>
+      <div class="hero-footnote"><span>Operations experience</span><i aria-hidden="true">·</i><span>Analytical thinking</span><i aria-hidden="true">·</i><span>Curiosity, always</span></div>
+    </div>
+    <div class="question-board" aria-label="Explore my three career interests">
+      <div class="board-top"><span>ONE BACKGROUND. THREE LENSES.</span></div>
+      <div class="board-visual" aria-hidden="true"><div class="atom-system"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="orbit orbit-three"></span><div class="core"><span>ASK BETTER</span><strong>questions.</strong><span class="core-plus">+</span></div><span class="orbit-label label-one">CONTEXT</span><span class="orbit-label label-two">EVIDENCE</span><span class="orbit-label label-three">IMPACT</span><span class="board-node node-one"></span><span class="board-node node-two"></span><span class="board-node node-three"></span></div></div>
+      <div class="lens-tabs" role="tablist" aria-label="Career lens"><button id="lens-data" role="tab" aria-controls="lens-panel" aria-selected="true" data-lens="data"><span>Data</span></button><button id="lens-business" role="tab" aria-controls="lens-panel" aria-selected="false" tabindex="-1" data-lens="business"><span>Business</span></button><button id="lens-operations" role="tab" aria-controls="lens-panel" aria-selected="false" tabindex="-1" data-lens="operations"><span>Operations</span></button></div>
+      <div class="lens-panel" id="lens-panel" role="tabpanel" aria-labelledby="lens-data" tabindex="0"><p id="lens-description">Find patterns. Test assumptions. Make the story in the data clear.</p><a id="lens-explore" href="#work">Explore this lens <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="work-section" id="work" aria-labelledby="work-title">
+    <div class="page-width">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE EVIDENCE</p><h2 id="work-title">Explore the notebook<span class="purple">.</span></h2></div><p>Start with a skill or follow a question.<br> Professional experience. Projects from question to delivery.</p></div>
+      <div class="work-toolbar"><div class="segmented" aria-label="Work record filter"><button class="active" data-kind="all" aria-pressed="true">All work <span>4</span></button><button data-kind="experience" aria-pressed="false">Experience <span>2</span></button><button data-kind="project" aria-pressed="false">Projects <span>2</span></button></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="work-search" type="search" placeholder="Search the notebook" aria-label="Search portfolio"><kbd aria-hidden="true">/</kbd></label></div>
+      <div class="filter-row"><label class="type-filter"><span>TYPE</span><select id="type-filter" aria-label="Filter by project type"><option value="all">All types</option><option value="data">Data analysis</option><option value="business">Business & process</option><option value="operations">Operations & risk</option><option value="research">School & research</option></select></label><div class="skill-filters" aria-label="Filter by skill"><span class="filter-caption">SKILL</span><button class="active" data-skill="all" aria-pressed="true">All</button><button data-skill="User analysis" aria-pressed="false">User analysis</button><button data-skill="Design" aria-pressed="false">Design</button><button data-skill="Implementation" aria-pressed="false">Implementation</button><button data-skill="SQL" aria-pressed="false">SQL</button><button data-skill="Excel" aria-pressed="false">Excel</button><button data-skill="Power Query" aria-pressed="false">Power Query</button><button data-skill="Python" aria-pressed="false">Python</button><button data-skill="Power BI" aria-pressed="false">Power BI</button><button data-skill="KYC" aria-pressed="false">KYC</button><button data-skill="Documentation" aria-pressed="false">Documentation</button></div></div>
+      <div class="results-meta"><p id="result-count" role="status" aria-live="polite"></p><button id="clear-filters" class="text-link" hidden>Clear filters <span aria-hidden="true">×</span></button></div>
+      <div class="work-grid" id="work-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">⌕</span><h3>No matching records yet.</h3><p id="empty-description"></p><button class="button secondary" id="empty-reset">Reset filters</button></div>
+      <div class="evidence-note"><span class="note-mark" aria-hidden="true">i</span><p><strong>A note on evidence.</strong> Experience records reflect my professional background. The P0 case study presents checked public-source analysis and states its workbook limitations. The i-WAVE case study follows a research prototype from analysis through implementation and pilot evaluation.</p></div>
+    </div>
+  </section>
+
+  <section class="about-section page-width" id="about" aria-labelledby="about-title">
+    <div class="about-intro"><p class="eyebrow">02 / THE PERSON BEHIND THE WORK</p><h2 id="about-title">From resolving cases<br>to understanding<br><em>the bigger picture.</em></h2><p>I work in selling partner support at Amazon, where I navigate merchant onboarding, identity verification, payment issues and account problems.</p><p>That work has made me interested in what sits behind individual cases: recurring problems, clearer processes and the information teams need to make better decisions.</p><p>With a BSc in Computer Science and an MSc in Interactive Media from University College Cork, I am building my next chapter in analysis.</p><button class="text-link" id="copy-intro">Copy a short introduction <span aria-hidden="true">↗</span></button><p class="copy-status" id="copy-status" role="status"></p></div>
+    <div class="background"><div class="background-title">A FEW POINTS OF CONTEXT <span aria-hidden="true">↙</span></div><ol class="timeline"><li><span class="timeline-dot"></span><p class="timeline-date">APR 2024 — PRESENT</p><h3>Selling Partner Support Specialist</h3><p>Amazon · Cork, Ireland</p><span class="timeline-tag">Operations & problem solving</span></li><li><span class="timeline-dot"></span><p class="timeline-date">JUL — OCT 2025 · SEASONAL ROLE</p><h3>KYC Investigation Specialist</h3><p>Amazon · Cork, Ireland</p><span class="timeline-tag">Risk review & documentation</span></li><li><span class="timeline-dot"></span><p class="timeline-date">EDUCATION</p><h3>Technology meets human experience</h3><p>MSc Interactive Media · University College Cork<br>BSc Computer Science</p><span class="timeline-tag">Technical foundation</span></li></ol></div>
+  </section>
+
+  <section class="toolkit-section page-width" id="toolkit" aria-labelledby="toolkit-title"><div class="section-heading"><div><p class="eyebrow">03 / THE TOOLKIT</p><h2 id="toolkit-title">Skills with context<span class="purple">.</span></h2></div><p>A tool is useful when it answers a question.<br> Select a skill to find its current evidence.</p></div><div class="toolkit-grid"><article><span class="toolkit-number">01</span><h3>Working with information</h3><p>Excel and SQL for organising information, querying records and supporting operational analysis.</p><div class="tool-buttons"><button data-tool="Excel">Excel <span>↗</span></button><button data-tool="SQL">SQL <span>↗</span></button></div><span class="skill-level">Used in an operational context</span></article><article><span class="toolkit-number">02</span><h3>Understanding operations</h3><p>Merchant support, KYC review, structured documentation and investigating complex cases.</p><div class="tool-buttons"><button data-tool="KYC">KYC <span>↗</span></button><button data-tool="Documentation">Documentation <span>↗</span></button></div><span class="skill-level">Professional experience</span></article><article><span class="toolkit-number">03</span><h3>Building the next layer</h3><p>Developing Python and Power BI skills through structured analytics learning. Project evidence is still to be added.</p><div class="tool-buttons"><button data-tool="Python">Python <span>↗</span></button><button data-tool="Power BI">Power BI <span>↗</span></button></div><span class="skill-level learning">Currently developing</span></article></div></section>
+
+
+
+  <section class="closing page-width"><p class="eyebrow">WHAT COMES NEXT</p><h2>Good analysis starts<br>with a better question<span class="purple">.</span></h2><p>Based in Cork. Exploring Data Analyst, Business Analyst<br>and Operational Analyst opportunities in Ireland and Europe.</p><a class="text-link" href="#work">Back to the evidence <span aria-hidden="true">↑</span></a></section>
+</main>
+<footer class="page-width"><a href="#home" class="footer-brand">Iris Mou | Portfolio</a><p>A portfolio in progress. Built on real work.</p><span class="private-label"><span aria-hidden="true">◈</span> Public portfolio</span></footer>
+
+<dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title"><button class="dialog-close" aria-label="Close project details" data-close-detail>×</button><div id="detail-content"></div></dialog>
+
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

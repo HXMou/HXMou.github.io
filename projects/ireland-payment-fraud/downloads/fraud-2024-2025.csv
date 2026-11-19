@@ -1,0 +1,15 @@
+Year,Method_Code,Method,FRD_VALUE_EUR,FRD_VOLUME_COUNT,Source,Vintage,Retrieved
+2024,QPCT,Credit Transfer,67605679.28,30223,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPCT,Credit Transfer,83343101.03,34557,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2024,QPCP,Card Payment,43013608.82,417230,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPCP,Card Payment,51010183.67,428997,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2024,QPEM,E-Money Payment,25633955.07,37058,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPEM,E-Money Payment,40424281.9,28334,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2024,QPDD,Direct Debit,9534.49,89,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPDD,Direct Debit,12207.98,97,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2024,QPAY,Cheques,178694,32,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPAY,Cheques,77927.53,8,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2024,QPRD,Money Remittance,3531246.06,21633,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPRD,Money Remittance,3314523.89,15574,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2024,QPCW,Cash Withdrawals,829721.58,3157,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
+2025,QPCW,Cash Withdrawals,853008.38,3273,"CBI Payment Fraud Statistics 2025, Chart 1",2025 annual release (2024 revised comparator),2026-11-01
