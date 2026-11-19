@@ -1,18 +1,22 @@
 // Mostly static page sections: header, about, toolkit, closing and footer.
 import { useState } from 'react';
 import { intro, skills as evidencedSkills } from '../data/records.js';
+import { contact } from '../data/contact.js';
 
-export function Header() {
+// `page` marks the current page. On the CV page the section links point back to the homepage.
+export function Header({ page = 'home' }) {
+  const home = page === 'home' ? '' : '/';
   return (
     <header className="site-header">
-      <a href="#home" className="brand" aria-label="Iris Mou | Portfolio home">
+      <a href={`${home}#home`} className="brand" aria-label="Iris Mou | Portfolio home">
         <span className="brand-symbol" aria-hidden="true"><i /><i /><i /></span>
         <span>Iris Mou |<br /><strong>Portfolio</strong></span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#work">Explore work <span>↗</span></a>
-        <a href="#about">About</a>
-        <a href="#toolkit">Toolkit</a>
+        <a href={`${home}#work`}>Explore work <span>↗</span></a>
+        <a href={`${home}#about`}>About</a>
+        <a href={`${home}#toolkit`}>Toolkit</a>
+        <a href="/cv/" className="nav-cv" aria-current={page === 'cv' ? 'page' : undefined}>CV</a>
       </nav>
     </header>
   );
@@ -20,7 +24,7 @@ export function Header() {
 
 const timeline = [
   { date: 'APR 2024 — PRESENT', title: 'Selling Partner Support Specialist', place: 'Amazon · Cork, Ireland', tag: 'Operations & problem solving' },
-  { date: 'JUL — OCT 2025 · SEASONAL ROLE', title: 'KYC Investigation Specialist', place: 'Amazon · Cork, Ireland', tag: 'Risk review & documentation' },
+  { date: 'JUL — SEP 2025 · SEASONAL ROLE', title: 'KYC Investigation Specialist', place: 'Amazon · Cork, Ireland', tag: 'Risk review & documentation' },
   { date: 'EDUCATION', title: 'Technology meets human experience', place: <>MSc Interactive Media · University College Cork<br />BSc Computer Science</>, tag: 'Technical foundation' },
 ];
 
@@ -102,16 +106,26 @@ export function Closing() {
         <p className="eyebrow">WHAT COMES NEXT</p>
         <h2>Good analysis starts<br />with a better question<span className="purple">.</span></h2>
         <p>Based in Cork. Exploring Data Analyst, Business Analyst<br />and Operational Analyst opportunities in Ireland and Europe.</p>
-        <a className="text-link" href="#work">Back to the evidence <span aria-hidden="true">↑</span></a>
+        <div className="contact-links" id="contact">
+          <a className="button primary" href={`mailto:${contact.email}`}>Email me <span aria-hidden="true">↗</span></a>
+          <a className="button secondary" href={contact.linkedin} target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a className="text-link" href="/cv/">View my CV <span aria-hidden="true">→</span></a>
+        </div>
+        <p className="contact-email">{contact.email}</p>
       </section>
   );
 }
 
-export function Footer() {
+export function Footer({ page = 'home' }) {
   return (
     <footer className="page-width">
-      <a href="#home" className="footer-brand">Iris Mou | Portfolio</a>
+      <a href={page === 'home' ? '#home' : '/'} className="footer-brand">Iris Mou | Portfolio</a>
       <p>A portfolio in progress. Built on real work.</p>
+      <nav className="footer-contact" aria-label="Contact">
+        <a href={`mailto:${contact.email}`}>Email</a>
+        <a href={contact.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+        <a href={contact.cvPdf} download>CV (PDF)</a>
+      </nav>
       <span className="private-label"><span aria-hidden="true">◈</span> Public portfolio</span>
     </footer>
   );

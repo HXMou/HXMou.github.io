@@ -102,7 +102,7 @@ export function createOrbitSketch(getState) {
 
         // Label pinned to a fixed point of the orbit.
         const [rawX, ly] = pointOn(o, a, b, p.radians(o.labelAt), squeeze);
-        const fs = p.width < 420 ? 10 : 12;
+        const fs = 12;
         p.textSize(fs);
         p.textStyle(e > 0.5 ? p.BOLD : p.NORMAL);
         const tw = p.textWidth(o.label) + 12;

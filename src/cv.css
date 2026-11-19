@@ -1,0 +1,50 @@
+/* CV page: section title in a left column, content in a right column. */
+@import './contact.css';
+
+.cv-page { padding-top: 64px; padding-bottom: 72px; }
+.cv-hero { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding-bottom: 40px; }
+.cv-hero h1 { font-size: 64px; letter-spacing: -3px; margin-bottom: 12px; }
+.cv-location { color: var(--muted); font-size: 16px; margin-bottom: 10px; }
+.cv-contact { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; }
+.cv-contact a { color: var(--purple); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.cv-download { flex-shrink: 0; }
+
+.cv-section { display: grid; grid-template-columns: 240px 1fr; gap: 48px; padding: 40px 0; border-top: 1px solid var(--line); }
+.cv-section-title { font-family: monospace; font-size: 13px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: var(--purple); margin: 4px 0 0; position: sticky; top: 24px; align-self: start; }
+.cv-section-body { max-width: 780px; }
+.cv-profile { font-size: 18px; line-height: 1.7; margin: 0; color: #393b37; }
+
+.cv-entry + .cv-entry { margin-top: 36px; }
+.cv-entry-head h3 { font-size: 20px; letter-spacing: -.4px; margin: 0 0 4px; }
+.cv-entry-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+.cv-dates { font-family: monospace; font-size: 13px; }
+.cv-bullets { margin: 0; padding-left: 20px; display: grid; gap: 10px; font-size: 15px; line-height: 1.65; }
+.cv-bullets li::marker { color: var(--purple); }
+.cv-bullets strong { font-weight: 600; }
+.cv-note { margin: 0; font-size: 14px; color: var(--muted); }
+.cv-entry:has(.cv-note) .cv-entry-meta { margin-bottom: 4px; }
+.cv-section-body > .cv-entry:not(:has(.cv-bullets)) + .cv-entry { margin-top: 22px; }
+
+.cv-skills { margin: 0; display: grid; gap: 16px; }
+.cv-skills div { display: grid; grid-template-columns: 200px 1fr; gap: 16px; }
+.cv-skills dt { font-weight: 600; font-size: 15px; }
+.cv-skills dd { margin: 0; font-size: 15px; line-height: 1.65; }
+
+.cv-end { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-top: 36px; border-top: 1px solid var(--line); }
+
+@media (max-width: 900px) {
+  .cv-section { grid-template-columns: 1fr; gap: 18px; padding: 32px 0; }
+  .cv-section-title { position: static; }
+}
+@media (max-width: 600px) {
+  .cv-page { padding-top: 36px; }
+  .cv-hero { flex-direction: column; align-items: flex-start; }
+  .cv-hero h1 { font-size: 46px; letter-spacing: -2px; }
+  .cv-profile { font-size: 16px; }
+  .cv-entry-head h3 { font-size: 18px; }
+  .cv-skills div { grid-template-columns: 1fr; gap: 4px; }
+}
+@media print {
+  .site-header, footer, .cv-download, .cv-end { display: none; }
+  .cv-section-title { position: static; }
+}

@@ -46,7 +46,7 @@ export const records = [
     types: ['operations'],
     title: 'Bringing structure to KYC investigations',
     company: 'Amazon',
-    date: 'July — October 2025 · seasonal role',
+    date: 'July — September 2025 · seasonal role',
     label: 'RISK REVIEW & DOCUMENTATION',
     skills: ['KYC', 'Documentation'],
     summary:
@@ -61,7 +61,7 @@ export const records = [
     perspective:
       'This experience connects to operations and risk analysis through evidence review, consistent documentation and clear escalation decisions.',
     evidence:
-      'Professional experience summary based on my stated background. The seasonal assignment ran from July to October 2025. No case files or invented performance results are shown.',
+      'Professional experience summary based on my stated background. The seasonal assignment ran from July to September 2025. No case files or invented performance results are shown.',
     art: 'risk',
   },
   {

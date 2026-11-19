@@ -1,0 +1,13 @@
+/* Contact links (homepage closing section and footer) and the CV nav link.
+   Shared by the homepage and the CV page. */
+.contact-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 24px; margin-top: 28px; }
+.contact-email { margin: 16px 0 0; font-family: monospace; font-size: 13px; color: var(--muted); }
+.footer-contact { display: flex; gap: 20px; font-size: 13px; }
+.footer-contact a:hover, .contact-links .text-link:hover { color: var(--purple); }
+.site-header nav .nav-cv { border: 1px solid var(--ink); border-radius: 5px; padding: 6px 14px; align-self: center; }
+.site-header nav .nav-cv:hover, .site-header nav .nav-cv[aria-current='page'] { background: var(--purple); border-color: var(--purple); color: #fff; }
+@media (max-width: 600px) {
+  .site-header nav { gap: 14px; }
+  .site-header nav .nav-cv { padding: 4px 10px; }
+  .footer-contact { width: 100%; order: 4; }
+}
