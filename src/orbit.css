@@ -1,0 +1,5 @@
+/* p5 canvas replaces the CSS orbit spans; the HTML core sits on top. */
+.board-visual { position: relative; }
+.orbit-canvas { position: absolute; inset: 0; }
+.orbit-canvas canvas { display: block; }
+.board-visual .core { z-index: 1; pointer-events: none; }
