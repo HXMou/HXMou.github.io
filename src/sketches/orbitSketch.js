@@ -10,6 +10,8 @@ const LABEL = '#796e8c';
 
 // Orbit geometry as fractions of the canvas, matching the original CSS layout.
 const ORBITS = [
+  // lens: the hero tab that highlights this orbit; tilt in degrees; speed in radians per second;
+  // labelAt: the angle (degrees) on the orbit where the label sits.
   { lens: 'data', label: 'CONTEXT', w: 0.95, h: 0.6, tilt: -28, speed: 0.45, labelAt: 200 },
   { lens: 'business', label: 'EVIDENCE', w: 0.95, h: 0.6, tilt: 28, speed: -0.35, labelAt: 340 },
   { lens: 'operations', label: 'IMPACT', w: 0.52, h: 0.94, tilt: 20, speed: 0.6, labelAt: 70 },

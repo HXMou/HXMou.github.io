@@ -1,3 +1,4 @@
+// Mostly static page sections: header, about, toolkit, closing and footer.
 import { useState } from 'react';
 import { intro, skills as evidencedSkills } from '../data/records.js';
 

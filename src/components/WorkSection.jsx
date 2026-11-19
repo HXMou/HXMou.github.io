@@ -2,8 +2,12 @@ import { useEffect, useMemo, useRef } from 'react';
 import WorkCard from './WorkCard.jsx';
 import { records, skills, typeOptions } from '../data/records.js';
 
+// The "Explore the notebook" section: record-type toggle, search, type and skill filters,
+// and the filtered card grid.
+
 export const emptyFilters = { kind: 'all', type: 'all', skill: 'all', query: '' };
 
+// A record is shown only when it passes every active filter.
 const matches = (r, f) => {
   const q = f.query.trim().toLowerCase();
   return (

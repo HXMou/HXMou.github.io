@@ -11,6 +11,10 @@ const recordFromHash = () => {
   return records.find((r) => r.id === id && r.kind === 'experience') ?? null;
 };
 
+// Top-level state lives here:
+// - lens: the selected hero tab (Data / Business / Operations), shared with the p5 animation
+// - filters: the work grid filters, which the hero and toolkit can also set
+// - detail: the experience record open in the dialog, kept in sync with the URL hash
 export default function App() {
   const [lens, setLens] = useState('data');
   const [filters, setFilters] = useState(emptyFilters);

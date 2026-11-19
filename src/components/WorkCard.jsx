@@ -1,3 +1,6 @@
+// Renders one work record. Projects get a large card linking to their case study;
+// experience records get a smaller card that opens the detail dialog.
+
 const Tags = ({ skills }) => (
   <div className="card-tags">{skills.map((s) => <span key={s}>{s}</span>)}</div>
 );

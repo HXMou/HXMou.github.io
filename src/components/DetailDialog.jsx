@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 
+// Modal for an experience record. Opens when `record` is set; closing it calls onClose.
 // Native <dialog> keeps focus trapping and Escape handling from the browser.
 export default function DetailDialog({ record, onClose }) {
   const ref = useRef(null);

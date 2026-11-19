@@ -4,6 +4,9 @@ import { lenses } from '../data/records.js';
 
 const lensKeys = Object.keys(lenses);
 
+// Hero section: intro copy on the left, the "three lenses" board on the right.
+// The board combines the p5 canvas, an HTML core label and an accessible tab list
+// (arrow keys, Home and End move between tabs).
 export default function Hero({ lens, onLensChange, onExploreLens }) {
   const tabRefs = useRef({});
 
