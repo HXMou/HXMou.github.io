@@ -138,3 +138,8 @@
 }
 .qa-scroll-hint { display: none; font-size: 14px; color: var(--qa-teal-dark); margin: -16px 0 12px; }
 @media (max-width: 900px) { .qa-scroll-hint { display: block; } }
+
+/* Character roll on the headline numbers (see RollText.jsx). */
+.roll-line { display: inline-flex; overflow: hidden; line-height: 1.2; vertical-align: top; }
+.roll-char { display: flex; flex-direction: column; position: relative; }
+.roll-char > span:last-child { position: absolute; top: 100%; left: 0; }

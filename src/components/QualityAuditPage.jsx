@@ -1,4 +1,5 @@
 import { Header, Footer } from './Sections.jsx';
+import RollText from './RollText.jsx';
 import {
   meta, stats, stages, lanes, ME_LANE, mapNodes, mapEdges, habits, levels,
   requests, statusLabel, shows, boundaries,
@@ -168,7 +169,7 @@ export default function QualityAuditPage() {
             <p className="qa-lead">{meta.lead}</p>
             <dl className="qa-stats">
               {stats.map((s) => (
-                <div key={s.label} className={s.tone === 'accent' ? 'is-accent' : ''}><dt>{s.label}</dt><dd>{s.value}</dd></div>
+                <div key={s.label} className={s.tone === 'accent' ? 'is-accent' : ''}><dt>{s.label}</dt><dd><RollText text={s.value} /></dd></div>
               ))}
             </dl>
           </header>
