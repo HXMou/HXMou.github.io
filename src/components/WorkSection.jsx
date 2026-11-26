@@ -104,7 +104,7 @@ export default function WorkSection({ filters, setFilters, onOpen }) {
 
         <div className="evidence-note">
           <span className="note-mark" aria-hidden="true">i</span>
-          <p><strong>A note on evidence.</strong> Experience records reflect my professional background. The P0 case study presents checked public-source analysis and states its workbook limitations. The i-WAVE case study follows a research prototype from analysis through implementation and pilot evaluation.</p>
+          <p><strong>A note on evidence.</strong> Experience records reflect my professional background. The Quality Audit case study is written from my own notes with internal details removed. The P0 case study presents checked public-source analysis and states its workbook limitations. The i-WAVE case study follows a research prototype from analysis through implementation and pilot evaluation.</p>
         </div>
       </div>
     </section>

@@ -9,11 +9,12 @@ export default defineConfig({
   build: {
     // The p5 chunk (~580 kB) is lazy-loaded after the page renders.
     chunkSizeWarningLimit: 650,
-    // Two pages: the homepage and the CV page at /cv/.
+    // Pages built by Vite. Older case studies are static files in public/projects/.
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         cv: resolve(import.meta.dirname, 'cv/index.html'),
+        qualityAudit: resolve(import.meta.dirname, 'projects/quality-audit/index.html'),
       },
     },
   },

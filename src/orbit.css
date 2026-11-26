@@ -4,3 +4,9 @@
 .orbit-canvas { position: absolute; inset: 0; }
 .orbit-canvas canvas { display: block; }
 .board-visual .core { z-index: 1; pointer-events: none; }
+
+/* Homepage card visual for the Quality Audit project. */
+.audit-visual .audit-ladder { list-style: none; margin: 18px 0; padding: 0; display: grid; gap: 8px; }
+.audit-visual .audit-ladder li { display: flex; align-items: center; gap: 10px; font: 600 13px monospace; letter-spacing: .8px; text-transform: uppercase; margin-left: calc((3 - var(--step)) * 22px); }
+.audit-visual .audit-ladder i { width: 12px; height: 12px; border-radius: 50%; background: var(--purple); box-shadow: 0 0 0 4px var(--lavender); }
+.audit-visual .audit-ladder li:last-child i { background: #fff; border: 2px solid var(--purple); }

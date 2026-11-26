@@ -2,6 +2,21 @@
 // cards, filter counts and search pick it up automatically.
 export const records = [
   {
+    id: 'quality-audit',
+    kind: 'project',
+    types: ['operations', 'business'],
+    title: 'When the right answer fails the audit',
+    label: 'QUALITY AUDIT · OPERATIONS IMPROVEMENT',
+    metaSuffix: 'PROBLEM TO PROGRESS',
+    skills: ['Root-cause analysis', 'Escalation', 'Stakeholder management', 'Documentation'],
+    summary:
+      'Spotting that correctly resolved cases were failing audits, proving it with evidence, and taking it from my team to the Quality organisation in six days.',
+    stage: 'Dispute route agreed · procedure review in progress',
+    cta: 'Explore the case study',
+    url: 'projects/quality-audit/',
+    visual: 'audit',
+  },
+  {
     id: 'ireland-payment-fraud',
     kind: 'project',
     types: ['data'],

@@ -6,6 +6,19 @@ const Tags = ({ skills }) => (
 );
 
 function ProjectVisual({ record }) {
+  if (record.visual === 'audit') {
+    // A miniature of the case study's process map: the issue climbing three levels.
+    const levels = ['Quality', 'Manager', 'Supervisor', 'Team'];
+    return (
+      <div className="project-card-visual audit-visual">
+        <span className="project-visual-label">3 LEVELS · 6 DAYS</span>
+        <ol className="audit-ladder">
+          {levels.map((l, i) => <li key={l} style={{ '--step': i }}><i aria-hidden="true" />{l}</li>)}
+        </ol>
+        <p>13 cases. 27 voices.<br />One structured escalation.</p>
+      </div>
+    );
+  }
   if (record.visual === 'iwave') {
     return (
       <div className="project-card-visual iwave-visual">
