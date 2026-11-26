@@ -5,7 +5,7 @@ export const records = [
     id: 'quality-audit',
     kind: 'project',
     types: ['operations', 'business'],
-    title: 'When the right answer fails the audit',
+    title: 'From process compliance to outcome accuracy',
     label: 'QUALITY AUDIT · OPERATIONS IMPROVEMENT',
     metaSuffix: 'PROBLEM TO PROGRESS',
     skills: ['Root-cause analysis', 'Escalation', 'Stakeholder management', 'Documentation'],

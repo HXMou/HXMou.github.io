@@ -1,78 +1,127 @@
 // Content for the Quality Audit case study (/projects/quality-audit/).
-// Source: my own case-story notes. Internal identifiers, ticket and appeal IDs,
-// seller details, colleague names and internal tool names are left out for
-// public use. Figures are from my own records and are not independently verified.
+// Structure and wording follow the "Quality Audit Process Diagram" design.
+// For public use, internal ticket, tool and team names are replaced with plain
+// descriptions, and colleague quotes are summarised. Figures come from my own
+// records and are not independently verified.
 
 export const meta = {
-  eyebrow: 'OPERATIONS IMPROVEMENT · QUALITY AUDIT',
-  title: ['From process compliance', 'outcome accuracy'],
-  lead: 'After AI-assisted auditing arrived, my team kept failing audits on cases they had resolved correctly. I turned that frustration into evidence, took it three levels up in six days, and turned the answer into steps the team could use.',
-  role: 'Selling Partner Support (KYC) · initiator and driver',
-  period: 'Sep – Nov 2026 · in progress',
-  stakeholders: '27-person support team, 2 partner support teams, supervisor, manager, Quality Programs lead',
+  eyebrow: 'OPERATIONAL PROCESS · KYC QUALITY AUDIT · SEP–NOV 2026',
+  title: ['From “process compliance”', 'to “outcome accuracy”'],
+  lead: 'How I turned scattered team frustration into evidence, took it through three escalation levels in 6 days, and gave the frontline something they could act on the same day.',
 };
 
+// tone: 'teal' (default) or 'accent' (magenta, for the headline result)
 export const stats = [
-  { value: '27', label: 'teammates’ feedback consolidated into one problem statement' },
-  { value: '2', label: 'partner teams backed the issue the day I raised it' },
-  { value: '3 / 3', label: 'test tickets returned the same answer the procedure already gave' },
-  { value: '13', label: 'affected cases collected as evidence' },
-  { value: '3', label: 'escalation levels reached: supervisor, manager, Quality' },
-  { value: '6 days', label: 'from formal escalation to a Quality response' },
+  { value: '27', label: 'voices consolidated' },
+  { value: '13', label: 'cases as evidence' },
+  { value: '4', label: 'root causes' },
+  { value: '3', label: 'escalation levels' },
+  { value: '6 days', label: 'escalation to Quality reply', tone: 'accent' },
 ];
 
-export const problem = {
-  heading: 'Right answer. Failed audit.',
-  points: [
-    'Weekly audits per specialist rose from 2 to 3–4 after AI-assisted auditing was introduced, and failure rates went up.',
-    'Many defects were procedural: the specialist gave the correct outcome but was marked down for skipping a step whose result was already known.',
-    'Appeals were slow and inconsistent, and a team of 27 was losing confidence in the audit process.',
-  ],
-  insight: 'The audit measured whether every step was followed, not whether the seller got the right answer.',
-};
-
-// Process map: how the issue moved from a hunch to an agreed mechanism.
-export const steps = [
-  { key: 'prove', date: 'Sep', phase: 'Prove it', action: 'Raised 3 test tickets on a recurring case type and tracked every reply.', outcome: 'All 3 matched the existing procedure. The audited step added waiting time but never changed the outcome.' },
-  { key: 'raise', date: '12 Nov', phase: 'Raise it', action: 'Named the high failure rate and unclear defect comments at a cross-team forum.', outcome: 'Two partner teams reported the same problem on the spot. It became a cross-team issue.' },
-  { key: 'structure', date: '16–20 Nov', phase: 'Structure it', action: 'Consolidated feedback from 27 teammates, collected 13 cases, found 4 root causes and mapped impact across 5 areas.', outcome: 'Scattered frustration became one evidence-based problem statement.' },
-  { key: 'escalate', date: '20 Nov', phase: 'Escalate it', action: 'Sent my manager a structured escalation: summary, impact table, root causes, 4 requests, procedure extracts and case evidence.', outcome: 'The issue entered management follow-up.' },
-  { key: 'align', date: '23–24 Nov', phase: 'Align', action: 'Walked my supervisor, who was asked to fact-check, through the reasoning, the team’s concerns and my position.', outcome: 'He agreed in writing the same day and recommended outcome-first auditing and KYC training for auditors.' },
-  { key: 'cross', date: '25 Nov', phase: 'Go cross-functional', action: 'My manager brought in the Quality Programs lead and asked for an escalation route.', outcome: 'The issue moved from team level into the Quality organisation.' },
-  { key: 'land', date: '26 Nov', phase: 'Land it', action: 'Turned Quality’s reply into a point-by-point action guide for the team, and sent Quality the evidence packs it asked for the same day.', outcome: 'A decision on paper became steps the frontline can follow.' },
+// "The process, step by step": one column per stage, one row per question.
+export const stages = [
+  {
+    date: 'Mid Sep', name: 'Notice',
+    asked: 'Are we being failed on outcomes, or on steps?',
+    did: 'Raised 3 test tickets on a recurring account-access error; tracked every reply.',
+    told: 'Resolver teams',
+    changed: '3 of 3 replies matched the procedure: the step adds waiting, not accuracy.',
+  },
+  {
+    date: '12 Nov', name: 'Test',
+    asked: 'Is this just my team, or a pattern?',
+    did: 'Flagged the high failure rate and unclear defect comments at a cross-team forum.',
+    told: '2 partner support teams',
+    changed: 'Both partner teams agreed the same day. Now a cross-team issue.',
+  },
+  {
+    date: '16–20 Nov', name: 'Structure',
+    asked: 'Can frustration become a case someone can act on?',
+    did: 'Gathered feedback from 27 peers, 13 cases, 4 root causes, 5 impact areas.',
+    told: '27-member support team',
+    changed: 'A structured, evidence-based problem statement.',
+  },
+  {
+    date: '20–25 Nov', name: 'Escalate',
+    asked: 'Right people, right order, no surprises?',
+    did: 'Emailed my manager: 4 requests + appendices. Called my supervisor before he replied.',
+    told: 'Manager → Supervisor → Quality Programs',
+    changed: 'Supervisor agreed in writing. Quality engaged.',
+  },
+  {
+    date: '26 Nov', name: 'Land',
+    asked: 'Is a decision done before the frontline can use it?',
+    did: 'Turned Quality’s reply into a point-by-point team guide; sent the evidence packs Quality asked for.',
+    told: '27 peers + Quality lead',
+    changed: 'Dispute route and calibration trigger confirmed. Procedure review committed.',
+  },
 ];
 
-// Mind map: the problem at the centre, four branches around it.
-export const mindMap = {
-  centre: ['Correct outcomes,', 'failed audits'],
-  branches: [
-    { key: 'evidence', label: 'Evidence', items: ['3 / 3 test tickets', '13 affected cases', '27 teammates’ feedback', '2 partner teams'] },
-    { key: 'impact', label: 'Impact', items: ['Seller experience', 'Team efficiency', 'Quality metrics', 'Compliance', 'Team morale'] },
-    { key: 'asks', label: 'Requests', items: ['Judge the outcome', 'Judge on info at the time', 'KYC context for auditors', 'Calibration & appeal times', 'Clarify one procedure'] },
-    { key: 'results', label: 'Results so far', items: ['Clear dispute route', 'Calibration trigger', 'Procedure review agreed', 'Team action guide'] },
-  ],
+// "Process map: who joined, and when". Lanes top to bottom; nodes sit on a lane
+// at a column. Edges: 'me' = solid magenta (I pushed it), 'others' = dashed teal.
+export const lanes = ['Partner teams', 'Support team (27)', 'Me', 'Supervisor', 'Manager', 'Quality lead'];
+export const ME_LANE = 2;
+
+export const mapNodes = {
+  notice:   { lane: 2, col: 0, date: 'Mid Sep', text: ['3 tickets:', 'step ≠ outcome'] },
+  forum:    { lane: 2, col: 1, date: '12 Nov', text: ['Raise at', 'the forum'] },
+  partners: { lane: 0, col: 1, date: 'Same day', text: ['2 teams agree'] },
+  build:    { lane: 2, col: 2, date: '16–20 Nov', text: ['13 cases,', '4 root causes'] },
+  team:     { lane: 1, col: 2, date: 'Feedback in', text: ['27 members'] },
+  email:    { lane: 2, col: 3, date: '20 Nov', text: ['Escalation', 'email'] },
+  mgr1:     { lane: 4, col: 3, date: '20 Nov', text: ['Takes it into', 'follow-up'] },
+  mgr2:     { lane: 4, col: 4, date: '23 Nov', text: ['Brings in my', 'supervisor to verify'] },
+  align:    { lane: 2, col: 5, date: '24 Nov', text: ['Align call with', 'supervisor'] },
+  sv:       { lane: 3, col: 5, date: '24 Nov', text: ['Agrees', 'in writing'] },
+  mgr3:     { lane: 4, col: 6, date: '25 Nov', text: ['Loops in', 'Quality lead'] },
+  quality:  { lane: 5, col: 6, date: '26 Nov', text: ['Dispute route,', 'procedure review'], strong: true },
+  land:     { lane: 2, col: 6, date: '26 Nov', text: ['Team guide +', 'evidence packs'] },
+  guide:    { lane: 1, col: 6, date: '26 Nov', text: ['Gets action', 'guide'] },
 };
 
-// status: done | partial | watching | open
+export const mapEdges = [
+  ['notice', 'forum', 'me'], ['forum', 'build', 'me'], ['build', 'email', 'me'],
+  ['email', 'align', 'me'], ['align', 'land', 'me'],
+  ['partners', 'forum', 'others'], ['team', 'build', 'others'],
+  ['email', 'mgr1', 'me'], ['mgr1', 'mgr2', 'others'], ['mgr2', 'sv', 'others'],
+  ['align', 'sv', 'me'], ['sv', 'mgr3', 'others'], ['mgr3', 'quality', 'others'],
+  ['land', 'guide', 'me'],
+];
+
+// "Mind map: how I worked the problem". Left branches teal, right magenta.
+export const habits = [
+  { n: 1, title: 'Gather evidence', side: 'left', lines: ['3 tickets: step adds wait, not accuracy', '13 affected cases collected', '27 team voices consolidated'] },
+  { n: 2, title: 'Frame the problem', side: 'left', lines: ['4 root causes, 5 impact areas', 'Seller experience, efficiency,', 'metrics, compliance, morale'] },
+  { n: 3, title: 'Make clear asks', side: 'left', lines: ['4 requests, each tied to a cause', 'Appendix: procedure extracts, ticket', 'proof, case list, KYC analysis'] },
+  { n: 4, title: 'Build allies first', side: 'right', lines: ['Raise at the forum', '2 partner teams back it same day', 'Cross-team issue, not one voice'] },
+  { n: 5, title: 'Escalate in order', side: 'right', lines: ['Manager → Supervisor → Quality lead', 'Align with my supervisor before his reply', 'No surprises at any level'] },
+  { n: 6, title: 'Close the loop', side: 'right', lines: ['Team guide for 27 peers', 'Evidence packs for Quality', 'Track open items (audit volume)'] },
+];
+
+// "How it escalated": bar height shows seniority.
+export const levels = [
+  { date: '12 Nov', who: 'Peers', text: 'Cross-team forum. 2 teams back the issue.', height: 1 },
+  { date: '23–24 Nov', who: 'Supervisor', text: 'Verifies appeals, then I walk through the reasoning. Recommends outcome-first audits.', height: 2 },
+  { date: '20 Nov', who: 'Manager', text: 'Formal email. Senior owner: pulls in my supervisor, then Quality.', height: 3 },
+  { date: '25–26 Nov', who: 'Quality Programs', text: 'Replies in 6 days: dispute route, calibration trigger, procedure review.', height: 4 },
+];
+
+// "Where my 4 requests landed". status: done | partial | watching
 export const requests = [
-  { ask: 'Add an outcome-based dimension to the audit', response: 'New dispute criteria now accept “process gap outside the specialist’s control” and “conflicting or unclear guidance” as valid reasons.', status: 'done', next: 'Mechanism in place. Team guided to use these reasons.' },
-  { ask: 'Judge handling on the information available at the time', response: 'Evidence from the time of contact is now a valid dispute reason.', status: 'done', next: 'Mechanism in place. Team guided to attach it.' },
-  { ask: 'Give auditors KYC context through training or expert input', response: 'Auditors are trained before covering KYC, and further review layers catch errors.', status: 'partial', next: 'Partly addressed. Watching dispute outcomes.' },
-  { ask: 'Regular calibration and a defined appeal time', response: 'Supervisor decisions now have a target time and written reasons. Repeated accepted disputes on one audit point trigger auditor calibration.', status: 'watching', next: 'Monitoring. Team disputing consistently so the trigger can be reached.' },
-  { ask: 'Clarify the procedure behind one recurring defect', response: 'Quality agreed to review the cases and asked for detailed evidence.', status: 'watching', next: 'Evidence sent the same day. Awaiting review.' },
-  { ask: 'Higher weekly audit volume (2 → 3–4)', response: 'No response yet.', status: 'open', next: 'Open. Possible follow-up.' },
+  { ask: 'Add an outcome-based dimension to the audit', status: 'done', response: 'New dispute criteria make “process gap outside the specialist’s control” and “unclear guidance” valid override reasons.' },
+  { ask: 'Assess handling against the information I had at the time', status: 'done', response: 'Evidence from the time of contact is now a valid override reason.' },
+  { ask: 'Add KYC context to auditing: training or expert input', status: 'partial', response: 'Auditors are trained before covering KYC, and further review layers catch human error. Monitoring via dispute outcomes.' },
+  { ask: 'Regular calibration and a defined appeal time', status: 'watching', response: 'Supervisor decisions now have a target time and written reasons. Repeated accepted disputes on one audit point trigger calibration.' },
 ];
+export const statusLabel = { done: 'In place', partial: 'Partly', watching: 'Monitoring' };
 
-export const statusLabel = { done: 'In place', partial: 'Partly addressed', watching: 'Monitoring', open: 'Open' };
-
-export const abilities = [
-  { title: 'Spot the pattern', text: 'Saw that individual audit failures shared one cause instead of treating each as bad luck.' },
-  { title: 'Prove it cheaply', text: 'Used three test tickets to show the audited step never changed the outcome, before asking anyone to change anything.' },
-  { title: 'Build a coalition', text: 'Brought partner teams and 27 colleagues behind one problem statement.' },
-  { title: 'Escalate with structure', text: 'Gave decision-makers root causes, impact and specific requests, not complaints.' },
-  { title: 'Influence without authority', text: 'Aligned my supervisor before he replied, and kept the issue moving across three levels.' },
-  { title: 'Close the loop', text: 'Turned the response into a team guide and delivered requested evidence the same day.' },
+export const shows = [
+  { name: 'Dive Deep', text: 'Proof before opinion.' },
+  { name: 'Earn Trust', text: 'Aligning before escalating.' },
+  { name: 'Ownership', text: 'Carrying it to a usable result.' },
+  { name: 'Influencing without authority', text: 'Moving four levels with evidence, not rank.' },
 ];
 
 export const boundaries =
-  'This is an ongoing workplace improvement, written up from my own notes. Ticket, appeal and case identifiers, seller information, colleague names and internal tool names are removed. Figures and outcomes are reported from my records and cannot be independently checked here. Some requests are still open.';
+  'An ongoing workplace improvement, written up from my own notes. Ticket, appeal and case identifiers, seller information, colleague names and internal tool names are removed. Figures and outcomes are reported from my records and cannot be independently checked here. One further item, the higher weekly audit volume, is still open.';
