@@ -1,3 +1,6 @@
+import { useLayoutEffect, useRef } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Header, Footer } from './Sections.jsx';
 import RollText from './RollText.jsx';
 import {
@@ -13,7 +16,43 @@ const ROWS = [
   ['changed', 'It changed', 'accent'],
 ];
 
+gsap.registerPlugin(ScrollTrigger);
+
+// "It changed" cells are flash cards: each starts face-down (stage name) and
+// flips over to the result when the row scrolls into view, one after another.
+function FlipCard({ stage, children }) {
+  return (
+    <div className="qa-flip">
+      <div className="qa-flip-inner">
+        <div className="qa-flip-result">{children}</div>
+        <div className="qa-flip-cover" aria-hidden="true">
+          <span>{stage}</span>
+          <small>What changed?</small>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function StepTable() {
+  const rowRef = useRef(null);
+
+  useLayoutEffect(() => {
+    const cards = rowRef.current.querySelectorAll('.qa-flip-inner');
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      gsap.set(cards, { rotateY: 180 }); // show the results straight away
+      return () => gsap.set(cards, { clearProps: 'transform' });
+    }
+    const tween = gsap.to(cards, {
+      rotateY: 180,
+      duration: 0.9,
+      ease: 'back.out(1.4)',
+      stagger: 0.15,
+      scrollTrigger: { trigger: rowRef.current, start: 'top 85%', once: true },
+    });
+    return () => { tween.scrollTrigger?.kill(); tween.revert(); };
+  }, []);
+
   return (
     <>
       <table className="qa-steps">
@@ -27,9 +66,13 @@ function StepTable() {
         </thead>
         <tbody>
           {ROWS.map(([key, label, tone]) => (
-            <tr key={key} className={`row-${key}`}>
+            <tr key={key} className={`row-${key}`} ref={key === 'changed' ? rowRef : undefined}>
               <th scope="row" className={tone === 'accent' ? 'is-accent' : ''}>{label}</th>
-              {stages.map((s) => <td key={s.name}>{s[key]}</td>)}
+              {stages.map((s) => (
+                <td key={s.name}>
+                  {key === 'changed' ? <FlipCard stage={s.name}>{s.changed}</FlipCard> : s[key]}
+                </td>
+              ))}
             </tr>
           ))}
         </tbody>

@@ -39,7 +39,7 @@
 .qa-steps .row-changed th { font-style: normal; }
 .qa-steps tbody td { font-size: 15px; line-height: 1.5; vertical-align: top; padding-bottom: 26px; }
 .qa-steps .row-asked td { font-style: italic; }
-.qa-steps .row-changed td { background: var(--qa-blue-cell); font-weight: 600; color: #15344c; padding: 14px 12px 22px; font-size: 15.5px; }
+.qa-steps .row-changed td { padding: 0; height: 1px; } /* height lets the card fill the cell */
 .qa-step-cards { display: none; }
 
 /* Process map */
@@ -143,3 +143,13 @@
 .roll-line { display: inline-flex; overflow: hidden; line-height: 1.2; vertical-align: top; }
 .roll-char { display: flex; flex-direction: column; position: relative; }
 .roll-char > span:last-child { position: absolute; top: 100%; left: 0; }
+
+/* Flash cards in the "It changed" row. The result face sits in normal flow so it
+   sets the height; the cover is laid over it and faces the viewer first. */
+.qa-flip { perspective: 900px; height: 100%; }
+.qa-flip-inner { position: relative; height: 100%; transform-style: preserve-3d; }
+.qa-flip-result, .qa-flip-cover { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.qa-flip-result { height: 100%; transform: rotateY(180deg); background: var(--qa-blue-cell); font-weight: 600; color: #15344c; padding: 14px 12px 22px; font-size: 15.5px; line-height: 1.5; }
+.qa-flip-cover { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 14px 12px; background: var(--qa-teal-dark); color: #fff; }
+.qa-flip-cover span { font-size: 20px; font-weight: 600; }
+.qa-flip-cover small { font-size: 14px; font-style: italic; opacity: .85; }
